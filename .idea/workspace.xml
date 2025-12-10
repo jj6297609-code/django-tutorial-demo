@@ -5,10 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="7c78c7fb-4b79-47b6-8fc2-739a97447367" name="更改" comment="">
-      <change afterPath="$PROJECT_DIR$/polls/static/polls/images/background.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/polls/static/polls/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/data_source_mapping.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/polls/templates/polls/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/polls/templates/polls/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/polls/admin.py" beforeDir="false" afterPath="$PROJECT_DIR$/polls/admin.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -62,7 +61,7 @@
     "RunOnceActivity.git.unshallow": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "django.template.preview.state": "SHOW_EDITOR_AND_PREVIEW",
-    "git-widget-placeholder": "part5",
+    "git-widget-placeholder": "part6",
     "last_opened_file_path": "C:/Users/lhb/PycharmProjects/教学demo/polls/static/polls/images",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -125,7 +124,7 @@
       <updated>1765159212570</updated>
       <workItem from="1765159213644" duration="5290000" />
       <workItem from="1765281849714" duration="2276000" />
-      <workItem from="1765331648523" duration="3757000" />
+      <workItem from="1765331648523" duration="4719000" />
     </task>
     <servers />
   </component>
